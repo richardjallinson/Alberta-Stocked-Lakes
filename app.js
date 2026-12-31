@@ -45,7 +45,7 @@ const I18N={
   parksNearNote:"Straight-line distance. Only parks with drive-in campgrounds are listed. See park shows the stocked waters around it.",
   // Survey / species-presence wording. Three distinct facts — see speciesGap().
   fishPresentHead:"Fish in this lake",
-  fishPresentSub:"This app holds Alberta's stocking reports, 2009 to now.",
+  fishPresentSub:"From Alberta’s stocking reports since 2009 and its fall netting surveys, 2013 to 2025. Not a complete list of what lives here.",
   fishPresentSeparate:"Separate from the stocking history below.",
   fishPresentTap:"Tap one for a link to the current rules.",
   // The netting-survey card. It sits next to "Fish species present" and was
@@ -400,7 +400,7 @@ const I18N={
   openData:"Alberta fish stocking reports",openDataSub:"The reports behind this app",
   footerSources:"Stocking data: Government of Alberta. Contains information licensed under the Open Government Licence - Alberta. Lake names, towns and campgrounds: © OpenStreetMap contributors and Overture Maps Foundation. Weather and alerts: Environment and Climate Change Canada.",
   footerDisclaimer:"Not an official Government of Alberta application. Always confirm the current regulations before you fish.",
-  noSpeciesRecorded:"No stocking on record",notStocked:"None on record",emptyHidden:"Not shown: {n} named lakes with no stocking on record since 2009.",emptyShow:"Show",emptyShown:"Included: {n} named lakes with no stocking on record since 2009.",emptyHide:"Hide",latestStocking:"Latest stocking",speciesUnavailable:"Species unavailable",
+  noSpeciesRecorded:"No stocking on record",notStocked:"None on record",emptyHidden:"Not shown: {n} named lakes with no fish on record here.",emptyShow:"Show",emptyShown:"Included: {n} named lakes with no fish on record here.",emptyHide:"Hide",latestStocking:"Latest stocking",speciesUnavailable:"Species unavailable",
   exploreStocked:"Explore Alberta lakes",stockedNearMe:"Stocked lakes near me",recentWithin100:"Recently stocked within 100 km",
   myFishingTrips:"My Fishing Trips",tripsCount:"trips",
   settings:"Settings",helpAbout:"Help and about",withinKm:"Within {n} km",
@@ -455,7 +455,7 @@ const I18N={
   parksNearNote:"Distance à vol d’oiseau. Seuls les parcs avec terrains de camping accessibles en voiture sont répertoriés. Voir le parc affiche les plans d’eau ensemencés aux alentours.",
   // Formulation des relev\u00e9s d'esp\u00e8ces \u2014 trois faits distincts, voir speciesGap().
   fishPresentHead:"Poissons dans ce lac",
-  fishPresentSub:"Cette application contient les rapports d’ensemencement de l’Alberta depuis 2009.",
+  fishPresentSub:"D’après les rapports d’ensemencement de l’Alberta depuis 2009 et ses relevés au filet d’automne, de 2013 à 2025. Liste non exhaustive.",
   fishPresentSeparate:"Distinct de l'historique d'ensemencement ci-dessous.",
   fishPresentTap:"Touchez une esp\u00e8ce pour un lien vers les r\u00e8gles en vigueur.",
   surveyNone:"Aucun ensemencement n’est au dossier pour ce lac depuis 2009, et l’application n’a aucun relevé de poissons pour l’Alberta. Cela signifie qu’il n’y a pas de données, et non que le lac est vide.",
@@ -806,7 +806,7 @@ const I18N={
   openData:"Rapports d’ensemencement de l’Alberta",openDataSub:"Les rapports derrière cette application",
   footerSources:"Données d’ensemencement : gouvernement de l’Alberta. Contient de l’information visée par la licence Open Government Licence - Alberta. Noms de lacs, localités et campings : © les contributeurs d’OpenStreetMap et Overture Maps Foundation. Météo et alertes : Environnement et Changement climatique Canada.",
   footerDisclaimer:"Application non officielle du gouvernement de l’Alberta. V\u00e9rifiez toujours les r\u00e8glements en vigueur avant de p\u00eacher.",
-  noSpeciesRecorded:"Aucun ensemencement au dossier",notStocked:"Aucun au dossier",emptyHidden:"Non affichés : {n} lacs nommés sans ensemencement au dossier depuis 2009.",emptyShow:"Afficher",emptyShown:"Inclus : {n} lacs nommés sans ensemencement au dossier depuis 2009.",emptyHide:"Masquer",latestStocking:"Dernier ensemencement",speciesUnavailable:"Esp\u00e8ce non disponible",
+  noSpeciesRecorded:"Aucun ensemencement au dossier",notStocked:"Aucun au dossier",emptyHidden:"Non affichés : {n} lacs nommés sans poisson au dossier ici.",emptyShow:"Afficher",emptyShown:"Inclus : {n} lacs nommés sans poisson au dossier ici.",emptyHide:"Masquer",latestStocking:"Dernier ensemencement",speciesUnavailable:"Esp\u00e8ce non disponible",
   exploreStocked:"Explorer les lacs de l’Alberta",stockedNearMe:"Lacs ensemenc\u00e9s pr\u00e8s de moi",recentWithin100:"Ensemenc\u00e9s r\u00e9cemment dans un rayon de 100\u00a0km",
   myFishingTrips:"Mes sorties de p\u00eache",tripsCount:"sorties",
   settings:"Param\u00e8tres",helpAbout:"Aide et \u00e0 propos",withinKm:"Dans un rayon de {n}\u00a0km",
@@ -867,7 +867,7 @@ function translateStaticUI(){
    "ALBERTA" because the province name was swapped throughout. Saved-data names
    start "absl-" so the test sites can share one web address without reading
    each other's trips. */
-const APP_VERSION="ab-v1e";
+const APP_VERSION="ab-v1f";
 /* The guide's own website keeps its address from year to year; the PDF does not. */
 const AB_FISHING_HOME="https://mywildalberta.ca/";
 const AB_ANGLERS_GUIDE="https://albertaregulations.ca/fishingregs/index.html";
@@ -1962,7 +1962,7 @@ function speciesGap(list){
    shiner names are exactly the ones worth not guessing at.
 --------------------------------------------------------------------------- */
 const SPECIES_FR={
- "Tiger Trout":"Truite tigrée","Bull Trout":"Omble à tête plate","Grass Carp":"Carpe de roseau","Cutthroat Trout":"Truite fardée","Kokanee":"Kokani",
+ "Tiger Trout":"Truite tigrée","Bull Trout":"Omble à tête plate","Grass Carp":"Carpe de roseau","Spottail Shiner":"Queue à tache noire","Prussian Carp":"Carpe prussienne","Mountain Whitefish":"Ménomini de montagnes","Trout-perch":"Omisco","Cutthroat Trout":"Truite fardée","Kokanee":"Kokani",
  // Trout, char and salmon
  "Brook Trout":"Omble de fontaine","Brown Trout":"Truite brune","Rainbow Trout":"Truite arc-en-ciel",
  "Lake Trout":"Touladi","Aurora Trout":"Omble Aurora","Splake":"Truite moulac",
@@ -3968,7 +3968,7 @@ const exactRuleCard=fullRegCard, regulationCard=fullRegCard;
    app discovers in stocking or survey data are merged in on top. */
 /* ALBERTA: the app holds stocking reports only, so the wheel offers only fish
    in them and no pick is a dead end. */
-const SPORT_SPECIES=["Arctic Grayling","Brook Trout","Brown Trout","Cutthroat Trout","Rainbow Trout","Tiger Trout","Walleye"];
+const SPORT_SPECIES=["Arctic Grayling","Brook Trout","Brown Trout","Burbot","Cutthroat Trout","Lake Trout","Lake Whitefish","Northern Pike","Rainbow Trout","Tiger Trout","Walleye","Yellow Perch"];
 /* Stocking-table entries that are not something to go fishing for. They stay
    in a lake's history; they are kept off the species wheel. */
 const NOT_ON_WHEEL=new Set(["Baitfish","Crayfish","Grass Carp","Bull Trout"]);
