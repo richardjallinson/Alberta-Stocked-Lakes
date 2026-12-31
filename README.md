@@ -1,7 +1,7 @@
 # Alberta Stocked Lakes
 
 Stocked lakes of Alberta: where, which fish, how many and when. Works with no signal.
-Version **ab-v1g**. Sister to the Ontario, Manitoba and Saskatchewan apps.
+Version **ab-v1h**. Sister to the Ontario, Manitoba and Saskatchewan apps.
 
 ## Data
 
