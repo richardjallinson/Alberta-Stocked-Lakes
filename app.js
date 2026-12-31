@@ -15,8 +15,8 @@ const I18N={
   campBook:"Park page on Alberta Parks",campBookHome:"Booking, fees and season: Alberta Parks",
   campDirections:"Get directions to the park",
   campAround:"Stocked waters around the park",campFromPark:"from the park",campStocked:"stocked",
-  campNote:"Counts come from Alberta's fish stocking reports ({built}) and include only waters stocked since {year}. A few are creeks or rivers. Distances are straight lines, not driving distances. The list shows parks with a campground on OpenStreetMap, so some may be missing. This app is not connected with Alberta Parks or the Government of Alberta. Check fishing rules, park fees and access before you go.",
-  campSample:"Counts {n} Alberta parks and recreation areas with a campground on the map. A few parks may be missing.",
+  campNote:"Counts come from Alberta's fish stocking reports ({built}) and include only waters stocked since {year}. A few are creeks or rivers. Distances are straight lines, not driving distances. The parks come from Alberta’s camper’s guide (2016), so check that a campground is still open. This app is not connected with Alberta Parks or the Government of Alberta. Check fishing rules, park fees and access before you go.",
+  campSample:"Lists {n} Alberta parks and campgrounds you can drive to. A few may be missing.",
   campOsm:"Park and campground locations \u00a9 OpenStreetMap contributors (ODbL).",
   campNearArea:"near {area}",
   campNearTown:"Parks near {town}",campFromTown:"Distance from {town}",
@@ -34,15 +34,15 @@ const I18N={
   lakeCampStays:"Campgrounds and lodging",lakeCampDirections:"Directions",
   lakeCampNone:"Nothing within {n} km is on the map for this area. That means no data, not that there is nowhere to stay.",
   lakeCampOsm:"Locations © OpenStreetMap contributors (ODbL) and Overture Maps Foundation. Incomplete: confirm a place is open and taking bookings before you drive.",
-  campFeeLabel:"Campsite, per night",
-  campFeeNote:"Alberta Parks nightly rates for the {season} season: {eco} economy, {non} non-electric, {elec} electric and {full} full service. Booking adds a reservation fee of {res} for each campsite, and a park entry permit is extra ({entry} a day for a vehicle). Checked {checked}.",
+  campFeeLabel:"Basic campsite, per night",
+  campFeeNote:"Alberta Parks charges {eco} to {full} a night for a basic campsite, depending on the campground. Power, water and sewer hook-ups are {elec} a night each, and booking online adds {res} for each reservation. National parks set their own fees. {season} rates, checked {checked}.",
   campFeeStale:"Camping fees differ by campground and season. See Alberta Parks for current prices.",
   campNoParkName:"No park by that name. Tap Search to look for a town instead.",
   campNoMatch:"No park or town called \u201c{q}\u201d.",
   campNearLakeBtn:"\ud83c\udfd5\ufe0f Camping near this lake",campFind:"Park name or town",
   campNoData:"The park list isn't in this copy of the app.",
   parkSee:"See park",
-  parksNearNote:"Straight-line distance. Only parks with a campground on the map are listed; some are reached on foot. See park shows the stocked waters around it.",
+  parksNearNote:"Straight-line distance. Only parks with drive-in campgrounds are listed. See park shows the stocked waters around it.",
   // Survey / species-presence wording. Three distinct facts — see speciesGap().
   fishPresentHead:"Fish in this lake",
   fishPresentSub:"This app holds Alberta's stocking reports, 2009 to now.",
@@ -425,8 +425,8 @@ const I18N={
   campBook:"Page du parc sur Alberta Parks",campBookHome:"Réservations, tarifs et saison : Alberta Parks",
   campDirections:"Itin\u00e9raire vers le parc",
   campAround:"Plans d\u2019eau ensemenc\u00e9s autour du parc",campFromPark:"du parc",campStocked:"ensemenc\u00e9s",
-  campNote:"Les nombres proviennent des rapports d’ensemencement de l’Alberta ({built}) et ne comptent que les plans d’eau ensemencés depuis {year}. Quelques-uns sont des ruisseaux ou des rivières. Les distances sont à vol d’oiseau, pas des distances routières. La liste montre les parcs dont un camping figure sur OpenStreetMap; il peut en manquer. Cette application n’est pas associée à Alberta Parks ni au gouvernement de l’Alberta. Vérifiez les règlements de pêche, les tarifs du parc et l’accès avant de partir.",
-  campSample:"Compte {n} parcs et aires de récréation de l’Alberta dont un camping figure sur la carte. Quelques parcs peuvent manquer.",
+  campNote:"Les nombres proviennent des rapports d’ensemencement de l’Alberta ({built}) et ne comptent que les plans d’eau ensemencés depuis {year}. Quelques-uns sont des ruisseaux ou des rivières. Les distances sont à vol d’oiseau, pas des distances routières. Les parcs proviennent du guide du campeur de l’Alberta (2016) : vérifiez que le terrain est toujours ouvert. Cette application n’est pas associée à Alberta Parks ni au gouvernement de l’Alberta. Vérifiez les règlements de pêche, les tarifs du parc et l’accès avant de partir.",
+  campSample:"Répertorie {n} parcs et campings de l’Alberta accessibles en voiture. Il peut en manquer.",
   campOsm:"Emplacements des parcs et des terrains de camping \u00a9 les contributeurs d\u2019OpenStreetMap (ODbL).",
   campNearArea:"pr\u00e8s de {area}",
   campNearTown:"Parcs pr\u00e8s de {town}",campFromTown:"Distance de {town}",
@@ -444,15 +444,15 @@ const I18N={
   lakeCampStays:"Campings et h\u00e9bergement",lakeCampDirections:"Itin\u00e9raire",
   lakeCampNone:"Rien \u00e0 moins de {n} km ne figure sur la carte pour ce secteur. Cela signifie une absence de donn\u00e9es, pas qu\u2019il n\u2019y a nulle part o\u00f9 loger.",
   lakeCampOsm:"Emplacements © les contributeurs d’OpenStreetMap (ODbL) et Overture Maps Foundation. Données incomplètes : vérifiez qu’un établissement est ouvert et accepte les réservations avant de partir.",
-  campFeeLabel:"Emplacement, par nuit",
-  campFeeNote:"Tarifs par nuit de Alberta Parks pour la saison {season} : {eco} (\u00e9conomique), {non} (sans \u00e9lectricit\u00e9), {elec} (avec \u00e9lectricit\u00e9) et {full} (tous services). La r\u00e9servation ajoute des frais de {res} par emplacement, et le permis d\u2019entr\u00e9e au parc est en sus ({entry} par jour pour un v\u00e9hicule). V\u00e9rifi\u00e9 le {checked}.",
+  campFeeLabel:"Emplacement de base, par nuit",
+  campFeeNote:"Alberta Parks demande de {eco} à {full} par nuit pour un emplacement de base, selon le terrain. Les branchements (électricité, eau, égout) coûtent {elec} par nuit chacun, et la réservation en ligne ajoute {res}. Les parcs nationaux fixent leurs propres tarifs. Tarifs {season}, vérifiés le {checked}.",
   campFeeStale:"Les tarifs de camping varient selon le terrain et la saison. Consultez Alberta Parks pour les prix actuels.",
   campNoParkName:"Aucun parc de ce nom. Touchez Rechercher pour chercher une ville.",
   campNoMatch:"Aucun parc ni ville du nom de \u00ab {q} \u00bb.",
   campNearLakeBtn:"\ud83c\udfd5\ufe0f Camping pr\u00e8s de ce lac",campFind:"Nom du parc ou ville",
   campNoData:"La liste des parcs n\u2019est pas incluse dans cette copie de l\u2019application.",
   parkSee:"Voir le parc",
-  parksNearNote:"Distance à vol d’oiseau. Seuls les parcs dont un camping figure sur la carte sont répertoriés; certains ne sont accessibles qu’à pied. Voir le parc affiche les plans d’eau ensemencés aux alentours.",
+  parksNearNote:"Distance à vol d’oiseau. Seuls les parcs avec terrains de camping accessibles en voiture sont répertoriés. Voir le parc affiche les plans d’eau ensemencés aux alentours.",
   // Formulation des relev\u00e9s d'esp\u00e8ces \u2014 trois faits distincts, voir speciesGap().
   fishPresentHead:"Poissons dans ce lac",
   fishPresentSub:"Cette application contient les rapports d’ensemencement de l’Alberta depuis 2009.",
@@ -867,7 +867,7 @@ function translateStaticUI(){
    "ALBERTA" because the province name was swapped throughout. Saved-data names
    start "absl-" so the test sites can share one web address without reading
    each other's trips. */
-const APP_VERSION="ab-v1c";
+const APP_VERSION="ab-v1d";
 /* The guide's own website keeps its address from year to year; the PDF does not. */
 const AB_FISHING_HOME="https://mywildalberta.ca/";
 const AB_ANGLERS_GUIDE="https://albertaregulations.ca/fishingregs/index.html";
@@ -2442,9 +2442,10 @@ const PARK_KM_CHOICES=[15,35,60], PARK_KM_DEFAULT=35;
 const PARK_LAKE_KM=60;              // how far from a lake a park may be and still be listed on its sheet
 const PARK_RECENT_YEARS=4;          // "recently stocked" = the newest year in the data and the three before it
 const PARKS_HOME="https://www.albertaparks.ca/";
-/* ALBERTA: no prices. Alberta Parks fees differ by campground, so an empty "to"
-   keeps the app on the "see Alberta Parks for prices" line. */
-const PARK_FEES={to:"",checked:"",season:"",eco:0,non:0,elec:0,full:0,reservation:0,entry:0};
+/* ALBERTA: a range, because each campground sets its own price inside it. From
+   albertaparks.ca fee guidelines, updated Jan 13, 2026. Past "to" the app goes
+   back to "see Alberta Parks for prices". */
+const PARK_FEES={to:"2027-03-31",checked:"2026-12-30",season:"2026",eco:8,non:0,elec:8,full:31,reservation:12,entry:0};
 function parkFeesCurrent(now){
  const d=now||new Date(),p2=n=>String(n).padStart(2,"0");
  return d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate())<=PARK_FEES.to;
@@ -2773,7 +2774,7 @@ function renderPark(p){
  }).join("");
  el.innerHTML=`<button type="button" class="campBack" id="campBack">‹ ${t("campAllParks")}</button>
  <div class="detailhead parkHead"><div><h2>${esc(parkFullName(p))}</h2>${parkAreaLine(p)?`<div class="species">${esc(parkAreaLine(p))}</div>`:""}</div>${parkStar(p.id,true)}</div>
- <div class="detailgrid"><div><small>${t("campStockedWithin").replace("{km}",km)}</small><b>${num(near.length)}</b></div>${away?`<div><small>${townOrigin?esc(t("campFromTown").replace("{town}",townOrigin.name)):t("campFromYou")}</small><b>${esc(away)}</b></div>`:""}<div><small>${t("campYears")}</small><b>${rc.cutoff}–${rc.cutoff+PARK_RECENT_YEARS-1}</b></div>${parkFeesCurrent()?`<div><small>${t("campFeeLabel")}</small><b>${parkFeeCell()}</b></div>`:""}</div>
+ <div class="detailgrid"><div><small>${t("campStockedWithin").replace("{km}",km)}</small><b>${num(near.length)}</b></div>${away?`<div><small>${townOrigin?esc(t("campFromTown").replace("{town}",townOrigin.name)):t("campFromYou")}</small><b>${esc(away)}</b></div>`:""}<div><small>${t("campYears")}</small><b>${rc.cutoff}–${rc.cutoff+PARK_RECENT_YEARS-1}</b></div>${parkFeesCurrent()&&!/National Park$/.test(p.full||"")?`<div><small>${t("campFeeLabel")}</small><b>${parkFeeCell()}</b></div>`:""}</div>
  ${mapAvailable?`<div class="parkMapBlock"><div class="detailMapHead"><div class="baseSwitch parkBaseSwitch" role="group" aria-label="Basemap"><button type="button" data-pbase="map">${t("baseMap")}</button><button type="button" data-pbase="topo">${t("baseTopo")}</button></div></div><div class="parkMapWrap"><div id="parkMap" role="img" aria-label="${esc(parkFullName(p))}"></div><button type="button" class="mapExpand parkMapExpand" aria-label="${t("expandMap")}">${EXPAND_ICON}</button></div></div>`:""}
  <div class="actionstack parkActions">
   <a class="secondaryAction" target="_blank" rel="noopener" href="${esc(p.url||PARKS_HOME)}">${t(p.url?"campBook":"campBookHome")}</a>
