@@ -867,7 +867,7 @@ function translateStaticUI(){
    "ALBERTA" because the province name was swapped throughout. Saved-data names
    start "absl-" so the test sites can share one web address without reading
    each other's trips. */
-const APP_VERSION="ab-v1d";
+const APP_VERSION="ab-v1e";
 /* The guide's own website keeps its address from year to year; the PDF does not. */
 const AB_FISHING_HOME="https://mywildalberta.ca/";
 const AB_ANGLERS_GUIDE="https://albertaregulations.ca/fishingregs/index.html";
