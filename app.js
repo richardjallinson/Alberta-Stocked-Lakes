@@ -62,7 +62,7 @@ const I18N={
   metaUnidentified:"Not identified to species",
   speciesRecordedOne:"species recorded",
   speciesRecordedMany:"species recorded",
-  maxDepth:"Maximum depth",meanDepth:"Mean depth",surfaceArea:"Surface area",
+  maxDepth:"Deepest mapped",depthMaxOnly:"Alberta’s survey map of this lake shows about {max} ft at the deepest mapped line.",depthNote:"Depth from Alberta Geological Survey lake maps. The surveys are old and water levels change, so treat it as a guide.",meanDepth:"Mean depth",surfaceArea:"Surface area",
   waterClarity:"Water clarity",thermalRegime:"Thermal regime",
   // Status and progress lines
   loadingData:"Loading Alberta data…",loadingRecords:"Loading…",searchingAlberta:"Searching Alberta…",
@@ -122,8 +122,8 @@ const I18N={
   checklistLocked:"This trip has ended, so the checklist is kept as it was.",
   tripAlreadyOpen:"You already have a trip running on this lake — opened it instead.",
   lakeDepth:"Lake depth",
-  depthKnown:"Alberta's records give a mean depth of {mean} ft. No maximum depth is published.",
-  depthUnknown:"This app does not include lake depths for Alberta.",
+  depthKnown:"Alberta’s survey map of this lake shows about {max} ft at the deepest mapped line and about {mean} ft on average.",
+  depthUnknown:"This app has no depth for this lake. It holds survey depths for 168 Alberta lakes.",
   depthNotForNav:"Depth figures vary in age and accuracy and must never be used for navigation.",
   accessNotLoaded:"The access-point list has not loaded. Reload the app — it is bundled, so it does not need a connection.",
   lakeMapLabel:"Map of this lake",
@@ -398,7 +398,7 @@ const I18N={
   eatingGuide:"Eating fish caught in Alberta",eatingGuideSub:"Mercury and other consumption limits",
   ecWeather:"Environment Canada weather",ecWeatherSub:"Forecasts and marine warnings",
   openData:"Alberta fish stocking reports",openDataSub:"The reports behind this app",
-  footerSources:"Stocking data: Government of Alberta. Contains information licensed under the Open Government Licence - Alberta. Lake names, towns and campgrounds: © OpenStreetMap contributors and Overture Maps Foundation. Weather and alerts: Environment and Climate Change Canada.",
+  footerSources:"Stocking data: Government of Alberta. Contains information licensed under the Open Government Licence - Alberta. Lake depths: Alberta Geological Survey. Lake names, towns and campgrounds: © OpenStreetMap contributors and Overture Maps Foundation. Weather and alerts: Environment and Climate Change Canada.",
   footerDisclaimer:"Not an official Government of Alberta application. Always confirm the current regulations before you fish.",
   noSpeciesRecorded:"No stocking on record",notStocked:"None on record",emptyHidden:"Not shown: {n} named lakes with no fish on record here.",emptyShow:"Show",emptyShown:"Included: {n} named lakes with no fish on record here.",emptyHide:"Hide",latestStocking:"Latest stocking",speciesUnavailable:"Species unavailable",
   exploreStocked:"Explore Alberta lakes",stockedNearMe:"Stocked lakes near me",recentWithin100:"Recently stocked within 100 km",
@@ -468,7 +468,7 @@ const I18N={
   metaUnidentified:"Esp\u00e8ce non pr\u00e9cis\u00e9e",
   speciesRecordedOne:"esp\u00e8ce r\u00e9pertori\u00e9e",
   speciesRecordedMany:"esp\u00e8ces r\u00e9pertori\u00e9es",
-  maxDepth:"Profondeur maximale",meanDepth:"Profondeur moyenne",surfaceArea:"Superficie",
+  maxDepth:"Plus profond cartographié",depthMaxOnly:"La carte de relevé de ce lac indique environ {max} pi à la ligne la plus profonde cartographiée.",depthNote:"Profondeur tirée des cartes de lacs de l’Alberta Geological Survey. Les relevés sont anciens et le niveau de l’eau change : à titre indicatif.",meanDepth:"Profondeur moyenne",surfaceArea:"Superficie",
   waterClarity:"Transparence de l'eau",thermalRegime:"R\u00e9gime thermique",
   // Lignes d'\u00e9tat et de progression
   loadingData:"Chargement des donn\u00e9es de l’Alberta\u2026",loadingRecords:"Chargement\u2026",
@@ -529,8 +529,8 @@ const I18N={
   checklistLocked:"Cette sortie est terminée; la liste est conservée telle quelle.",
   tripAlreadyOpen:"Une sortie est déjà en cours sur ce lac — elle a été ouverte.",
   lakeDepth:"Profondeur du lac",
-  depthKnown:"Les relevés de l’Alberta indiquent une profondeur moyenne de {mean} pi. Aucune profondeur maximale n’est publiée.",
-  depthUnknown:"Cette application ne comprend pas la profondeur des lacs de l’Alberta.",
+  depthKnown:"La carte de relevé de ce lac indique environ {max} pi à la ligne la plus profonde cartographiée et environ {mean} pi en moyenne.",
+  depthUnknown:"Cette application n’a pas la profondeur de ce lac. Elle contient les profondeurs relevées de 168 lacs de l’Alberta.",
   depthNotForNav:"Les profondeurs varient en âge et en précision et ne doivent jamais servir à la navigation.",
   accessNotLoaded:"La liste des accès de pêche de l’Alberta n’est pas chargée. Elle exige une connexion et peut donc être indisponible au lac.",
   lakeMapLabel:"Carte de ce lac",
@@ -804,7 +804,7 @@ const I18N={
   eatingGuide:"Consommation du poisson p\u00each\u00e9 en Alberta",eatingGuideSub:"Mercure et autres limites de consommation",
   ecWeather:"M\u00e9t\u00e9o d'Environnement Canada",ecWeatherSub:"Pr\u00e9visions et avertissements maritimes",
   openData:"Rapports d’ensemencement de l’Alberta",openDataSub:"Les rapports derrière cette application",
-  footerSources:"Données d’ensemencement : gouvernement de l’Alberta. Contient de l’information visée par la licence Open Government Licence - Alberta. Noms de lacs, localités et campings : © les contributeurs d’OpenStreetMap et Overture Maps Foundation. Météo et alertes : Environnement et Changement climatique Canada.",
+  footerSources:"Données d’ensemencement : gouvernement de l’Alberta. Contient de l’information visée par la licence Open Government Licence - Alberta. Profondeurs : Alberta Geological Survey. Noms de lacs, localités et campings : © les contributeurs d’OpenStreetMap et Overture Maps Foundation. Météo et alertes : Environnement et Changement climatique Canada.",
   footerDisclaimer:"Application non officielle du gouvernement de l’Alberta. V\u00e9rifiez toujours les r\u00e8glements en vigueur avant de p\u00eacher.",
   noSpeciesRecorded:"Aucun ensemencement au dossier",notStocked:"Aucun au dossier",emptyHidden:"Non affichés : {n} lacs nommés sans poisson au dossier ici.",emptyShow:"Afficher",emptyShown:"Inclus : {n} lacs nommés sans poisson au dossier ici.",emptyHide:"Masquer",latestStocking:"Dernier ensemencement",speciesUnavailable:"Esp\u00e8ce non disponible",
   exploreStocked:"Explorer les lacs de l’Alberta",stockedNearMe:"Lacs ensemenc\u00e9s pr\u00e8s de moi",recentWithin100:"Ensemenc\u00e9s r\u00e9cemment dans un rayon de 100\u00a0km",
@@ -867,7 +867,7 @@ function translateStaticUI(){
    "ALBERTA" because the province name was swapped throughout. Saved-data names
    start "absl-" so the test sites can share one web address without reading
    each other's trips. */
-const APP_VERSION="ab-v1h";
+const APP_VERSION="ab-v1i";
 /* The guide's own website keeps its address from year to year; the PDF does not. */
 const AB_FISHING_HOME="https://mywildalberta.ca/";
 const AB_ANGLERS_GUIDE="https://albertaregulations.ca/fishingregs/index.html";
@@ -4114,6 +4114,7 @@ function presentBlock(l){
   <p class="panelNote">${t("fishPresentSub")}${l.stocked?" "+t("fishPresentSeparate"):""}${sp.length?" "+t("fishPresentTap"):""}</p>
   ${list}
   ${facts.length?`<div class="detailgrid">${facts.map(f=>`<div><small>${f[0]}</small>${esc(String(f[1]))}</div>`).join("")}</div>`:""}
+  ${depthFt(l.depthMax)?`<p class="setNote">${t("depthNote")}</p>`:""}
  </div>`;
 }
 
@@ -4139,7 +4140,7 @@ ${presentBlock(l)}
  <div id="lake-rules" class="tabAnchor"></div>${fullRegCard(l,l.species[0]||"Fish")}
  <div id="lake-eating" class="tabAnchor"></div><div class="infoCard"><h3>\u{1F37D}\uFE0F ${t("eatingGuide")}</h3>${advisoryPanel(l)}</div>
  <div id="lake-species" class="tabAnchor"></div>
- <div id="lake-depth" class="tabAnchor"></div><div class="infoCard"><h3>🌊 ${t("lakeDepth")}</h3><p>${depthFt(l.depthMean)?t("depthKnown").replace("{mean}",esc(depthFt(l.depthMean))):t("depthUnknown")}</p><p class="helpNote">${t("depthNotForNav")}</p></div>
+ <div id="lake-depth" class="tabAnchor"></div><div class="infoCard"><h3>🌊 ${t("lakeDepth")}</h3><p>${depthFt(l.depthMax)?t(depthFt(l.depthMean)?"depthKnown":"depthMaxOnly").replace("{max}",esc(depthFt(l.depthMax))).replace("{mean}",esc(depthFt(l.depthMean))):t("depthUnknown")}</p><p class="helpNote">${t("depthNotForNav")}</p></div>
  <div id="lake-stocking" class="tabAnchor"></div>${l.records.length?`<h3>${t("stockingHistory")}</h3>`:""}<div class="history">${history}</div>
  ${accessCard(l)}
  <div id="lake-camping" class="tabAnchor"></div>${lakeCampingCard(l)}

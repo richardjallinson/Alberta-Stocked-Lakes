@@ -1,7 +1,7 @@
 # Alberta Stocked Lakes
 
 Stocked lakes of Alberta: where, which fish, how many and when. Works with no signal.
-Version **ab-v1h**. Sister to the Ontario, Manitoba and Saskatchewan apps.
+Version **ab-v1i**. Sister to the Ontario, Manitoba and Saskatchewan apps.
 
 ## Data
 
@@ -9,6 +9,7 @@ Version **ab-v1h**. Sister to the Ontario, Manitoba and Saskatchewan apps.
 - Lake names and positions, campgrounds: OpenStreetMap contributors (ODbL), via Overture Maps.
 - Hotels and similar places: Overture Maps (CDLA-Permissive-2.0).
 - Other fish and lake areas: Alberta fall index netting summaries, 2013 to 2025 (Open Government Licence - Alberta).
+- Lake depths: Alberta Geological Survey, Alberta lake bathymetry, Digital Data 2008 (Open Government Licence - Alberta).
 - Park campgrounds and boat launches: The Camper's Guide to Alberta Parks, 2016 (Open Government Licence - Alberta).
 - Weather: Environment and Climate Change Canada.
 
