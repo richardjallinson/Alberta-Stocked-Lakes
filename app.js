@@ -45,7 +45,7 @@ const I18N={
   parksNearNote:"Straight-line distance. Only parks with drive-in campgrounds are listed. See park shows the stocked waters around it.",
   // Survey / species-presence wording. Three distinct facts — see speciesGap().
   fishPresentHead:"Fish in this lake",
-  fishPresentSub:"From Alberta’s stocking reports since 2009 and its fall netting surveys, 2013 to 2025. Not a complete list of what lives here.",
+  fishPresentSub:"From Alberta’s stocking reports since 2009, its fall netting surveys, 2013 to 2025, and its mercury testing. Not a complete list of what lives here.",
   fishPresentSeparate:"Separate from the stocking history below.",
   fishPresentTap:"Tap one for a link to the current rules.",
   // The netting-survey card. It sits next to "Fish species present" and was
@@ -94,7 +94,7 @@ const I18N={
   capHelp:"Help",
   accUnnamed:"not named on the map",
   nearestAccess:"Parks with a boat launch nearby",
-  accPoint:"Boat launch",accHand:"Hand launch, for canoes and small boats",
+  accPoint:"Boat launch",advTested:"Alberta tested these fish from this water for mercury: {fish} ({years}).",advYears:"{a} to {b}",advTestedNote:"This app does not show the results or how much is safe to eat. If Alberta set a limit for this water, it is in its advisory. Check it before you eat your catch.",accHand:"Hand launch, for canoes and small boats",
   accParking:"parking",
   accAccessible:"accessible",
   accFee:"user fee",
@@ -455,7 +455,7 @@ const I18N={
   parksNearNote:"Distance à vol d’oiseau. Seuls les parcs avec terrains de camping accessibles en voiture sont répertoriés. Voir le parc affiche les plans d’eau ensemencés aux alentours.",
   // Formulation des relev\u00e9s d'esp\u00e8ces \u2014 trois faits distincts, voir speciesGap().
   fishPresentHead:"Poissons dans ce lac",
-  fishPresentSub:"D’après les rapports d’ensemencement de l’Alberta depuis 2009 et ses relevés au filet d’automne, de 2013 à 2025. Liste non exhaustive.",
+  fishPresentSub:"D’après les rapports d’ensemencement de l’Alberta depuis 2009, ses relevés au filet d’automne, de 2013 à 2025, et ses analyses de mercure. Liste non exhaustive.",
   fishPresentSeparate:"Distinct de l'historique d'ensemencement ci-dessous.",
   fishPresentTap:"Touchez une esp\u00e8ce pour un lien vers les r\u00e8gles en vigueur.",
   surveyNone:"Aucun ensemencement n’est au dossier pour ce lac depuis 2009, et l’application n’a aucun relevé de poissons pour l’Alberta. Cela signifie qu’il n’y a pas de données, et non que le lac est vide.",
@@ -501,7 +501,7 @@ const I18N={
   capHelp:"Aide",
   accUnnamed:"sans nom sur la carte",
   nearestAccess:"Parcs avec mise à l’eau à proximité",
-  accPoint:"Mise à l’eau",accHand:"Mise à l’eau à la main, pour canots et petites embarcations",
+  accPoint:"Mise à l’eau",advTested:"L’Alberta a analysé le mercure dans ces poissons de ce plan d’eau : {fish} ({years}).",advYears:"de {a} à {b}",advTestedNote:"Cette application n’affiche ni les résultats ni les quantités sûres à manger. Si l’Alberta a fixé une limite pour ce plan d’eau, elle figure dans son avis. Consultez-le avant de manger vos prises.",accHand:"Mise à l’eau à la main, pour canots et petites embarcations",
   accParking:"stationnement",
   accAccessible:"accessible",
   accFee:"frais d’utilisation",
@@ -867,7 +867,7 @@ function translateStaticUI(){
    "ALBERTA" because the province name was swapped throughout. Saved-data names
    start "absl-" so the test sites can share one web address without reading
    each other's trips. */
-const APP_VERSION="ab-v1i";
+const APP_VERSION="ab-v1j";
 /* The guide's own website keeps its address from year to year; the PDF does not. */
 const AB_FISHING_HOME="https://mywildalberta.ca/";
 const AB_ANGLERS_GUIDE="https://albertaregulations.ca/fishingregs/index.html";
@@ -2141,8 +2141,9 @@ function ensureAdvisories(){
  advisoryPromise=Promise.resolve(false);
  return advisoryPromise;
 }
-function advisoryPanel(){
- return `<p>${t("advMbNote")}</p>
+function advisoryPanel(l){
+ const hg=l&&l.hg&&l.hg.length&&l.hgy?`<p><b>${esc(t("advTested").replace("{fish}",l.hg.map(speciesLabel).join(", ")).replace("{years}",l.hgy[0]===l.hgy[1]?String(l.hgy[0]):t("advYears").replace("{a}",l.hgy[0]).replace("{b}",l.hgy[1])))}</b></p>`:"";
+ return `${hg}<p>${t(hg?"advTestedNote":"advMbNote")}</p>
   <a class="secondaryAction" target="_blank" rel="noopener" href="${AB_CONSUMPTION}">${t("advOpenGuide")}</a>`;
 }
 function wireAdvisory(){}
@@ -3455,7 +3456,7 @@ function mergeWaterbodies(){
   const lid=String(w.lid||"").trim();
   const existing=lid?byLid.get(lid):null;
   if(existing){
-   existing.present=w.sp||[];
+   existing.present=w.sp||[];existing.hg=w.hg||null;existing.hgy=w.hgy||null;
    existing.narr=w.narr||"";existing.specialReg=!!w.sr;
    existing.depthMax=w.max;existing.depthMean=w.mean;existing.clarity=w.clar;
    existing.areaHa=w.area;existing.thermal=w.th;
@@ -3471,7 +3472,7 @@ function mergeWaterbodies(){
    waterbodyId:lid,
    latestYear:0,
    species:[],            // "species" means stocked species throughout the app
-   present:w.sp||[],
+   present:w.sp||[],hg:w.hg||null,hgy:w.hgy||null,
    narr:w.narr||"",specialReg:!!w.sr,
    depthMax:w.max,depthMean:w.mean,clarity:w.clar,areaHa:w.area,thermal:w.th,
    fmz:w.fmz||null,
